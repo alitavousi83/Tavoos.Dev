@@ -38,6 +38,9 @@
 
 **Deep Teal**
 
+
+![colorPalette1](./1.png)
+
 تأکیدهای ثانویه و عمق بصری
 
 ## **نسبت استفاده از رنگ‌ها**
@@ -66,6 +69,9 @@
 
 ---
 
+![colorPalette2](./2.png)
+
+
 1. **Deep Black:** `#111111`
 2. **Tech Blue:** `#85CED1`
 3. **Dark Slate:** `#202A2C`
@@ -81,6 +87,11 @@
 4. &#x20;**Ice White** — `#EAF4F3`
 5. &#x20;**Muted Gray** — `#8A9898`
 6. &#x20;**Deep Teal** — `#426F73`
+
+
+
+
+![colorPalette3](./3.png)
 
 ---
 ذخیره شد! 🎯
